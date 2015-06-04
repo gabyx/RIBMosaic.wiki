@@ -18,3 +18,5 @@ Step 4: Extract the contents of the repository and put the render_ribmosic folde
 Step 5: Start up blender
 
 Step 6: Open the
+
+To be continued :-)
