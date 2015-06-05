@@ -52,5 +52,5 @@ Step 14: Add a renderman shader to each object in the scene, lights too!
 
 Step 15: Press the render button.
 
-Step 16 Tweak any settings you want to get a desirable output (Remember to save your work :-) ).
+Step 16 Tweak any settings you want to get a desirable output (Remember to save your work ;-) ).
 ![](https://raw.githubusercontent.com/MWY3510/Pictures-For-RIB-Wiki/master/Suzanne-step16.jpg)
